@@ -23,3 +23,5 @@ Requires Cloudflare login (`npx wrangler login`) with access to the `jahyn-freel
 - Email: yathartha105@gmail.com
 - Book a free 30-min consultation: https://calendly.com/yathartha105/30min
 - GitHub: https://github.com/JAHYNGROUPOFTRADERS
+
+Deployed via Cloudflare Workers Builds from this repository (branch: main).
