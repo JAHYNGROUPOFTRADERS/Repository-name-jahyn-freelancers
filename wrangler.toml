@@ -1,0 +1,6 @@
+name = "jahyn-freelancers"
+compatibility_date = "2026-12-28"
+workers_dev = true
+
+[assets]
+directory = "./public"
